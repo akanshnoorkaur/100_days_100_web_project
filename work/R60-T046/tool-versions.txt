@@ -1,0 +1,3 @@
+Node.js: v26.13.1
+Playwright: See package.json
+Chromium: 159.0.8154.6
